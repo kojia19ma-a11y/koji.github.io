@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koji</title>
+<meta name="description" content="مونتير وموشن ديزاينر: ريلز، إعلانات، موشن جرافيك ومشاهد بالذكاء الاصطناعي.">
+<link rel="canonical" href="https://kojia19ma-a11y.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kojia19ma-a11y.github.io/">
+<meta property="og:title" content="Koji | مونتير وموشن ديزاينر">
+<meta property="og:description" content="ريلز، إعلانات، موشن جرافيك ومشاهد بالذكاء الاصطناعي.">
+<meta property="og:image" content="https://kojia19ma-a11y.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2317181b'/><path d='M10 6h12l-6 8z' fill='%234d8dff'/><path d='M15 12h2v15h-2z' fill='%234d8dff'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work" data-t="skip"></a>
+<header class="bar">
+  <a class="logo" href="#top" data-me="name"></a>
+  <nav>
+    <a href="#work" data-t="work"></a>
+    <a href="#clients" data-t="clients"></a>
+    <a href="#contact" data-t="contact"></a>
+    <button id="lang" type="button"></button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="intro">
+      <h1 data-me="role"></h1>
+      <p data-me="intro"></p>
+      <div class="actions">
+        <a class="btn solid" href="#work" data-t="seeWork"></a>
+        <a class="btn" href="#contact" data-t="talk"></a>
+      </div>
+    </div>
+    <div class="monitor">
+      <button class="screen" id="screen" type="button">
+        <video id="preview" muted loop playsinline></video>
+        <span class="play" aria-hidden="true"></span>
+      </button>
+      <div class="now">
+        <span class="tag" id="nowCat"></span>
+        <strong id="nowTitle"></strong>
+        <span id="nowClient"></span>
+        <span id="nowNote"></span>
+      </div>
+    </div>
+    <div class="timeline">
+      <ul class="tracks" id="tracks"></ul>
+      <div class="lanes" id="lanes" dir="ltr"><div class="head" id="head"></div></div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <div class="top"><h2 data-t="work"></h2><div class="filters" id="filters" role="group"></div></div>
+    <ul class="grid" id="grid"></ul><ul class="grid wide" id="gridWide"></ul>
+  </section>
+
+  <section id="clients" class="wrap">
+    <h2 data-t="clients"></h2>
+    <ul class="names" id="names"></ul>
+  </section>
+
+  <section id="contact" class="end">
+    <div class="wrap">
+      <h2 data-t="cta"></h2>
+      <p data-t="ctaNote"></p>
+      <div class="actions" id="links"></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap foot"><span data-me="name"></span><a href="#top" data-t="up"></a></footer>
+
+<dialog id="player">
+  <div class="stage"><video id="full" controls playsinline></video></div>
+  <div class="info">
+    <span class="tag" id="pCat"></span>
+    <h3 id="pTitle"></h3>
+    <p id="pClient"></p>
+    <p id="pNote"></p>
+    <div class="actions"><button class="btn" id="prev" type="button" data-t="prev"></button><button class="btn" id="next" type="button" data-t="next"></button></div>
+  </div>
+  <button class="close" id="close" type="button">✕</button>
+</dialog>
+<script src="config.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

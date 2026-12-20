@@ -79,6 +79,8 @@ h1{font-size:clamp(36px,5vw,72px);line-height:1.22}
 
 .end{margin-top:clamp(64px,9vw,120px);background:var(--ink);color:#fff;padding-block:clamp(56px,8vw,104px)}
 .end p{color:#b9bec7;margin-top:12px;max-width:34em}
+.meet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(28px,6vw,96px);align-items:center}
+.meet img{width:100%;height:auto;border-radius:10px;display:block}
 .end .btn{border-color:#fff}.end .btn:hover{background:#fff;color:var(--ink)}
 .foot{display:flex;justify-content:space-between;padding-block:22px}.foot a:hover{color:var(--head)}
 
@@ -105,6 +107,7 @@ dialog.wide .info{padding:20px 30px 24px;gap:4px}
  .timeline{grid-template-columns:minmax(0,1fr)}
  .tracks{display:flex;flex-wrap:wrap;border-right:0;border-bottom:1px solid var(--line);padding:8px 12px;gap:2px 16px}
  .tracks li{height:26px;border:0;padding:0;gap:6px;font-size:13px}
+ .meet{grid-template-columns:minmax(0,1fr)}.meet img{max-width:400px}
  dialog[open]{grid-template-columns:minmax(0,1fr);overflow:auto;width:94vw}
  .stage video{width:100%;height:56svh}
  .info{padding:18px}.info .actions{margin-top:10px}
